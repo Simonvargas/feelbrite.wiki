@@ -37,15 +37,11 @@
 | createdAt | date | not null |
 | updatedAt | date | not null |
 
-
-# Venues
+# House
 | column name | datatype | details |
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
 | name | integer| not null, FK(Trails)|
 | address | integer | not null, FK(Users)|
-| city | integer | not null |
-| state | text | not null |
-| zipCode | text | not null |
 | createdAt | date | not null |
 | updatedAt | date | not null |
