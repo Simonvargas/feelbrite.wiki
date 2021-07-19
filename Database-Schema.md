@@ -51,6 +51,14 @@
 
 * Categories belongsTo Events
 
+# Bookmark
+| column name | datatype | details |
+| ---- | ------ | ------------ |
+| id | integer | not null, PK |
+| createdAt | date | not null |
+| updatedAt | date | not null |
+
+
 <img width="705" alt="Screen Shot 2021-07-18 at 8 57 11 PM" src="https://user-images.githubusercontent.com/42120659/126088304-4c4b64db-9347-4447-a3c1-2b5d3db014e9.png">
 
 
