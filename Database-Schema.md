@@ -50,3 +50,6 @@
 | updatedAt | date | not null |
 
 * Categories belongsTo Events
+
+<img width="433" alt="Screen Shot 2021-07-18 at 8 53 38 PM" src="https://user-images.githubusercontent.com/42120659/126088223-559485d7-d174-410c-8ce9-91702d04eaa8.png">
+
