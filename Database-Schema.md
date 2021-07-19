@@ -19,6 +19,7 @@
 | hostId | string(255) | not null|
 | categoryId | int | not null |
 | name | varchar | not null |
+| image | string |  not null |
 | date | datetime | not null |
 | address| string(255) | not null |
 | city| string(255) | not null |
