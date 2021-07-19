@@ -8,6 +8,8 @@
 | createdAt |  date  | not null |
 | updatedAt |  date  | not null |
 
+* User hasMany Tickets
+* User hasMany Events
 
 # events
 | column name | datatype | details |
@@ -18,6 +20,10 @@
 | createdAt | date | not null |
 | updatedAt | date | not null |
 
+* Events belongsTo User
+* Events hasMany Tickets
+* Events hasMany Categories
+* Events hasMany Location
 
 # Tickets 
 | column name | datatype | details |
@@ -28,6 +34,9 @@
 | createdAt | date | not null |
 | updatedAt | date | not null |
 
+* Tickets belongsTo User
+* Tickets belongTo Events
+
 # Categories
 | column name | datatype | details |
 | ---- | ------ | ------------ |
@@ -37,7 +46,9 @@
 | createdAt | date | not null |
 | updatedAt | date | not null |
 
-# House
+* Categories belongsTo Events
+
+# Location
 | column name | datatype | details |
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
@@ -45,3 +56,5 @@
 | address | integer | not null, FK(Users)|
 | createdAt | date | not null |
 | updatedAt | date | not null |
+
+* Location belongsTo Events
