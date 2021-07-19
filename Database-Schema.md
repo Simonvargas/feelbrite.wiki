@@ -51,5 +51,6 @@
 
 * Categories belongsTo Events
 
-<img width="433" alt="Screen Shot 2021-07-18 at 8 53 38 PM" src="https://user-images.githubusercontent.com/42120659/126088223-559485d7-d174-410c-8ce9-91702d04eaa8.png">
+<img width="705" alt="Screen Shot 2021-07-18 at 8 57 11 PM" src="https://user-images.githubusercontent.com/42120659/126088304-4c4b64db-9347-4447-a3c1-2b5d3db014e9.png">
+
 
