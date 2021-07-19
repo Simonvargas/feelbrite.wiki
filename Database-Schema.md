@@ -16,7 +16,7 @@
 | column name | datatype | details |
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
-| hostId | string(255) | not null, unique|
+| hostId | string(255) | not null|
 | categoryId | int | not null |
 | name | varchar | not null |
 | date | datetime | not null |
