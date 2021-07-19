@@ -36,6 +36,7 @@
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
 | userId | integer | not null |
+| eventId | integer | not null |
 | createdAt | date | not null |
 | updatedAt | date | not null |
 
@@ -56,5 +57,7 @@
 | column name | datatype | details |
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
+| userId | integer | not null |
+| eventId | integer | not null |
 | createdAt | date | not null |
 | updatedAt | date | not null |
