@@ -15,5 +15,14 @@ This page displays a signup form.
 - POST /signup
 
 # `/`
-This apge display the home page.
+This page display the home page.
 - GET
+
+# `/profile`
+This page display the user profile. it contains their details about the user and their registration details for their events.
+
+# `/event/:id
+This page display details about a specific event that was clicked on by the user.
+
+# `/event
+This page display all of the events listed on the website that are available for registration by the user.
