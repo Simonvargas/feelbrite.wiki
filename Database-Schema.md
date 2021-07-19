@@ -61,3 +61,6 @@
 | eventId | integer | not null |
 | createdAt | date | not null |
 | updatedAt | date | not null |
+
+
+<img width="657" alt="Screen Shot 2021-07-19 at 5 38 34 PM" src="https://user-images.githubusercontent.com/42120659/126231017-28b0902b-0133-4336-9b33-b5451976287e.png">
