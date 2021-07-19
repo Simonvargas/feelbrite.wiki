@@ -16,7 +16,11 @@
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
 | hostId | string(255) | not null, unique|
-| venue | string(255) | not null, FK(Users) |
+| venueId | string(255) | not null, FK(Users) |
+| categoryId | int | not null |
+| name | varchar | not null |
+| date | datetime | not null |
+| capacity | int | not null |
 | createdAt | date | not null |
 | updatedAt | date | not null |
 
@@ -41,20 +45,8 @@
 | column name | datatype | details |
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
-| name | string(50) | not null, unique|
-| type | text | not null |
+| type | varchar | not null |
 | createdAt | date | not null |
 | updatedAt | date | not null |
 
 * Categories belongsTo Events
-
-# Location
-| column name | datatype | details |
-| ---- | ------ | ------------ |
-| id | integer | not null, PK |
-| name | integer| not null, FK(Trails)|
-| address | integer | not null, FK(Users)|
-| createdAt | date | not null |
-| updatedAt | date | not null |
-
-* Location belongsTo Events
