@@ -10,7 +10,6 @@
 
 * User hasMany Registration
 * User hasMany Event
-* User belongsToMany Event through bookmark
 
 # Events
 | column name | datatype | details |
@@ -54,13 +53,5 @@
 
 * Categories hasMany Events
 
-# Bookmark
-| column name | datatype | details |
-| ---- | ------ | ------------ |
-| id | integer | not null, PK |
-| userId | integer | not null |
-| eventId | integer | not null |
-| createdAt | date | not null |
-| updatedAt | date | not null |
 
-![Screen Shot 2021-07-19 at 6 12 15 PM](https://user-images.githubusercontent.com/42120659/126234050-7abdf3b7-7e5e-4e12-a69e-c23c5486e3bf.png)
+<img width="914" alt="Screen Shot 2021-07-19 at 10 45 53 PM" src="https://user-images.githubusercontent.com/42120659/126254363-bbca839e-8937-4a36-baf6-34582b6ca00c.png">
