@@ -9,4 +9,4 @@ List of the minimum viable product features, MVP
 Schema of the PostgresQL database
 
 ## [Frontend Routes](https://github.com/Simonvargas/matterovermind/wiki/FrontEnd-Routes)
-routes that return HTML page that user can interact with
+Routes that return HTML page that user can interact with
